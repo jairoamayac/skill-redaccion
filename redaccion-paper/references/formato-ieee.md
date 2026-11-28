@@ -45,7 +45,7 @@ Solo referencias entregadas por el usuario. Campos faltantes → `[FALTA: campo]
 ## Formato del documento
 
 - Encabezados numerados: nivel 1 en romanos y versalitas (I. INTRODUCCIÓN), nivel 2 con letra
-  (A. Muestras y reactivos), nivel 3 con número y cursiva (1) Extracción asistida por ultrasonido:).
+  (A. Muestras y reactivos), nivel 3 con número y cursiva (1) Ensayo de compresión:).
   Si el documento final es .md/.docx simple, aceptar 1., 1.1., 1.1.1.
 - Abstract precedido de "*Abstract*—" en negrita cursiva; palabras clave como "*Index Terms*—".
 - **Tablas**: "TABLA I" (romanos, versalitas) centrado arriba con el título debajo; notas al

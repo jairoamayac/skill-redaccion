@@ -11,7 +11,7 @@ autores.
 
 | Evitar (pasiva) | Preferir (activa) |
 |---|---|
-| Se observó un aumento del contenido de carotenoides por efecto del tratamiento térmico. | El tratamiento térmico aumentó 1.7 veces el contenido de carotenoides. |
+| Se observó un aumento de la resistencia por efecto del tratamiento térmico. | El tratamiento térmico aumentó 1.7 veces la resistencia a la compresión. |
 | Fue evaluado el efecto de la amplitud por medio de un diseño factorial. | Un diseño factorial 2³ evaluó el efecto de la amplitud, el tiempo y la relación S:BM. |
 | Los rendimientos fueron influenciados principalmente por la relación S:BM. | La relación S:BM controló el rendimiento (> 90 % de la variación). |
 | The samples were dried at 60 °C. | We dried the samples at 60 °C. / Hot-air drying (60 °C, 24 h) reduced water activity to 0.43. |
@@ -21,15 +21,15 @@ Guía por sección:
   ("Un procesador ultrasónico de sonda (VCX-750) aplicó…"). En español se admite la pasiva
   refleja ("Se secaron las muestras…") cuando el agente es irrelevante, pero **sin abusar**:
   máximo ~1 de cada 3 frases.
-- **Resultados**: sujeto = variable o tratamiento ("La variedad roja presentó…", "El ultrasonido redujo…").
-- **Discusión**: sujeto = el hallazgo o el mecanismo ("Esta diferencia se explica por…" → "La mayor
-  concentración de carotenoides en la cáscara explica esta diferencia").
+- **Resultados**: sujeto = variable o tratamiento ("La muestra B presentó…", "El catalizador redujo…", "El grupo intervenido mostró…").
+- **Discusión**: sujeto = el hallazgo o el mecanismo ("Esta diferencia se explica por…" → "El mayor
+  tamaño de partícula explica esta diferencia").
 
 ## 2. Tiempos verbales
 
 - Pasado: lo que se hizo y se obtuvo en ESTE estudio ("evaluamos", "presentó", "redujo").
-- Presente: conocimiento establecido y lo que muestran tablas/figuras ("Los carotenoides son
-  precursores de la vitamina A", "La Tabla 2 muestra…").
+- Presente: conocimiento establecido y lo que muestran tablas/figuras ("El concreto pierde
+  resistencia por encima de 300 °C", "La Tabla 2 muestra…").
 - Pasado para resultados de otros autores ("X et al. reportaron…").
 
 ## 3. Lista negra: muletillas típicas de IA
@@ -92,6 +92,6 @@ game-changer, novel (más de una vez), promising (más de una vez), remarkable, 
 
 ## 7. Cautela proporcional
 
-- Lo medido se afirma: "La variedad roja presentó mayor contenido de lípidos (14.21 ± 0.13 %)".
+- Lo medido se afirma: "La muestra B presentó mayor contenido de humedad (14.21 ± 0.13 %)".
 - Lo inferido se matiza una vez: "probablemente por…", "lo que sugiere…".
 - Lo no medido no se afirma. Si se menciona, se plantea como hipótesis o trabajo futuro.
